@@ -1,0 +1,407 @@
+/* feuille de style de mon premier */
+*{
+	margin: 0;
+	padding: 0;
+}
+body {
+	font-family: 'Oswald', sans-serif;
+	font-size: 85%;
+}
+
+h1{
+	color: #000000;
+	font-size: 50px;
+}
+h2{
+	color: #757575;
+	font-size: 16px;
+}
+p{
+	color: #595959;
+	font-size: 14px;
+}
+a{
+	color:#FFFFFF;
+	text-decoration: none;
+}
+a.actif{
+	text-decoration: underline;
+}
+a:hover{
+	color:#23EFEB;
+}
+a:visited, a:active{
+	color:#760707;
+	
+}
+/* regles de mise en page*/
+#global{
+	width: 980px;
+	margin: 0 auto;
+	background: #ffffff;
+}
+
+ul{
+	list-style-type:none;
+}
+/* règles du header*/
+
+#header{
+	text-align:center;
+	}
+
+#header img {
+	position:inherit;
+	margin-top:70px;
+	width: 150px;
+	height: 150px;
+	}
+
+#header h2{
+	text-align: center;
+}
+/* règles du menu*/
+
+#menu{
+	padding: 60px 0;
+}
+ul.nav{
+	text-align: center;
+
+}
+ul.nav li{
+	display:inline;
+	margin: 0 5px;
+}
+ul.nav li a{
+	font-size:16px;
+	padding: 10px 10px;
+	color: #000000;
+}
+ul.nav li a:hover{
+	color:#AFAFAF;
+}
+
+#conteneur {
+	background-color:#FFFFFF;}
+
+#conteneur h3{
+	font-size:35px;
+	text-align:center;
+	clear:left;
+	}
+		
+#icone1 {
+	
+	/*background:#48EBFF;*/
+	padding:40px;
+	margin:auto;
+    float: left;
+}
+
+#icone1 h3 {font-size:25px;}
+
+#icone2 {
+	margin-left:25px;
+	/*background:#48EBFF;*/
+	padding:40px;
+	float:left;  
+}
+
+#icone2 h3 {font-size:25px;}
+
+#icone3 {
+	
+	/*background:#48EBFF;*/
+	padding:40px;
+   	margin:auto;
+    float: right;
+	
+}
+
+#icone3 h3 {font-size:25px;}
+	
+.paint3, li {
+	text-align:center;
+	}
+
+.para { 
+position:inherit;
+font-size:12px;
+margin:auto;
+/*background-color:#FF31E4;*/
+width:230px;
+}	
+
+#portfo {
+	/*background-color:#3EF1CD;*/
+	clear:left;
+	margin:0;
+	}
+	
+.lineleft {
+/*	background-color:#FF0004;*/
+	position:relative;
+	bottom:-30px;
+	float:left;
+	left:50px;
+	}
+
+.lineleft li {
+	position:fixed;
+	}
+	
+.lineright {
+	/*background-color:#FF0004;*/
+	position:relative;
+	bottom:42px;
+	right:50px;
+	float:right;}
+	
+.lineright li {
+	top:0;
+	position:fixed;
+}
+	
+.portforline {
+	margin:auto;}
+
+#portfo h3 {
+	font-size:35px;}
+	
+
+#soustitre {
+	width:980px;
+	height:auto;
+	display:inline-block;
+	/*background-color:#FF4447;*/
+	text-align:center;
+}
+
+.log {
+	position:relative;
+	/*background-color:#C9C956;*/
+	display:inline-block;
+	right:15px;
+	}
+
+#soustitre li {
+	margin:200px;
+	/*background-color:#EDFF38;*/
+	display:inline;
+	}
+
+.oversite {
+	position: relative;
+	margin:auto;
+	/*overflow:hidden;*/ /*la fonction "hidden" suprimme l'effet du scroll*/
+	font-size:0;
+	font-weight:10px;
+	float:left;
+	padding-right:0.9%;
+	z-index:777;
+	min-height:157px;
+	color: #fff;
+	-webkit-font-smoothing: antialiased;
+	-webkit-transition: bottom 0.5s ease;
+	-moz-transition: bottom 0.5s ease-in-out;
+	-ms-transition: bottom 0.5s ease-in-out;
+	-o-transition: bottom 0.5s ease-in-out;
+	transition: bottom 0.5s ease-in-out;
+}
+
+.oversitright {
+	margin-top:-271px;
+	background-color:#FF0004;
+	float:right;
+}
+
+.oversitcenter {
+	margin:20px;
+	float:left;
+}
+
+#shadow_box {
+	margin-top:40px;
+	background-color:#CAFF3F;
+	text-align: left;
+	width:980px;
+	
+}
+
+#APropos {
+	margin-top:230px;
+	background-color:#979797;
+	bottom:0;
+	}
+
+#APropos h3 {
+/*	background-color:#41FF5C;*/
+	padding:20px;
+	color:#ffffff;}
+	
+#APropos .lineleft {
+	position:relative;
+	bottom:-56px;
+	float:left;
+	left:50px;
+	}
+	
+#APropos .lineright {
+	position:relative;
+	bottom:56px;
+	right:50px;
+	float:right;
+	}
+	
+#APropos p {
+	/*background-color:#FF0E12;*/
+	color:#ffffff;
+	margin-top:-30px;
+	padding:50px 50px;}
+	
+#pics img {
+	width:980px;}
+
+.Hcontact {
+	margin-top:-10px;
+	background-color:#eae630;
+	text-align:center;}
+
+.Hcontact h4 {
+	font-family: Gotham, "Helvetica Neue", Helvetica, Arial, sans-serif;
+	font-weight:lighter;
+	font-size:70px;
+	top:-100px;
+	color:#ffffff;
+	padding:50px;}
+	
+/* 	debut de mon formulaire */
+	
+	.grad-area .contact-form form textarea {
+    float: right;
+    height: 190px;
+    line-height: 24px;
+    padding-top: 10px;
+    padding-bottom: 0px;
+	}
+	
+	.grad-area .contact-form form input[type="text"],
+	.grad-area .contact-form form textarea {
+    width: 480px;
+    display: inline-block;
+    margin: 0 0 25px 0;
+    padding: 0px 0px 0px 10px;
+    border-top: 1px solid #c2c2c2;
+    border-left: 0px;
+    border-right: 0px;
+    border-bottom: 0px;
+    padding: 11px 0px 11px 10px;
+    border-radius: 5px;
+    -moz-border-radius: 5px;
+    -webkit-border-radius: 5px;
+    font-size: 20px;
+    font-size: 1.25rem;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    color: #555555;
+}
+
+textarea {
+    font-family: monospace;
+    border-color: rgb(169, 169, 169);
+}
+
+textarea {
+    -webkit-appearance: textarea;
+    background-color: white;
+    border-image-source: initial;
+    border-image-slice: initial;
+    border-image-width: initial;
+    border-image-outset: initial;
+    border-image-repeat: initial;
+    -webkit-rtl-ordering: logical;
+    -webkit-user-select: text;
+    flex-direction: column;
+    resize: auto;
+    cursor: auto;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    border: 1px solid;
+    padding: 2px;
+}
+		/* fin de mon formaulaire */
+/* règles du contenu id="content"*/
+
+/*.gauche{
+		width:278px;
+		float:left;
+		padding: 10px;
+		border-right: 1px solid grey;
+}
+.droite{
+		width:660px;
+		float:left;
+		padding: 10px;
+*/
+
+/* règles du footer id="footer"*/
+
+
+#footer{
+		background-color:#343F60;
+		clear:both;
+		/*margin-top: 10px;*/
+		/*padding-top: 5px;*/
+		text-align: center;
+		width:980px;
+		height:600px;
+		margin:auto;
+}
+
+ul.infos{
+		padding: 10px 0;
+}
+ul.infos li{
+		display:inline;
+		margin: 0 20px;
+}
+
+/*slider*/
+/**********SLIDER***********************/
+
+.rslides_container h1, h2{
+		font-size:xx-large;
+		color:#FFFFFF;
+		}
+		
+	.textH1 { 
+		
+		text-align:center;
+	}
+	
+	.textH2 { 
+		
+		text-align:center;
+	}
+	
+	.textH3 { 
+		
+		text-align:center;
+	}
+
+ul.rslide li a{
+		position:fixed;
+}
+
+
+a span{ 
+		
+		position:absolute;
+		marign:0 auto;
+		bottom:103px;
+		left:345px;
+		padding:5px;
+		color:white;
+		}
